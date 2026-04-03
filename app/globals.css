@@ -1,26 +1,71 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --color-primary-dark: #2A1B5E;
+  --color-primary-light: #4A3F8A;
+  --color-secondary: #E8A0BF;
+  --color-secondary-dark: #C77DBA;
+  --color-gold: #D4A84B;
+  --color-surface: rgba(255, 255, 255, 0.08);
+  --color-surface-border: rgba(255, 255, 255, 0.15);
+  --color-surface-elevated: rgba(255, 255, 255, 0.12);
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: rgba(255, 255, 255, 0.6);
+  --radius-card: 16px;
+  --radius-button: 24px;
+  --radius-input: 12px;
+  --radius-bubble: 16px;
+  --radius-bubble-sender: 4px;
+  --spacing-page: 16px;
+  --spacing-card-gap: 12px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html, body {
+  background: linear-gradient(180deg, var(--color-primary-dark) 0%, var(--color-primary-light) 100%);
+  color: var(--color-text-primary);
+  min-height: 100dvh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.glass {
+  background: var(--color-surface);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--color-surface-border);
+  border-radius: var(--radius-card);
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.gold-line-left {
+  border-left: 3px solid var(--color-gold);
 }
+
+.btn-glow {
+  box-shadow: 0 0 20px rgba(232, 160, 191, 0.3);
+}
+
+.btn-glow:active {
+  box-shadow: 0 0 30px rgba(232, 160, 191, 0.5);
+}
+
+@keyframes breathe {
+  0%, 100% { box-shadow: 0 0 15px rgba(232, 160, 191, 0.2); }
+  50% { box-shadow: 0 0 30px rgba(232, 160, 191, 0.5); }
+}
+
+.animate-breathe {
+  animation: breathe 2.5s ease-in-out infinite;
+}
+
+@keyframes gold-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(212, 168, 75, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(212, 168, 75, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(212, 168, 75, 0); }
+}
+
+.animate-gold-pulse {
+  animation: gold-pulse 0.6s ease-out;
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
