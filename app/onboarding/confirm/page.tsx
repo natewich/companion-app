@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { Suspense, useEffect } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { motion } from "framer-motion";
 import Image from "next/image";
@@ -11,7 +11,7 @@ import StarParticles from "@/components/StarParticles";
 import { useApp } from "@/lib/context";
 import { getCharacterForAvatar } from "@/lib/mock/characters";
 
-export default function ConfirmPage() {
+function ConfirmContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const avatarId = searchParams.get("avatar") || "r4-1";
@@ -92,5 +92,13 @@ export default function ConfirmPage() {
         </div>
       </div>
     </div>
+  );
+}
+
+export default function ConfirmPage() {
+  return (
+    <Suspense>
+      <ConfirmContent />
+    </Suspense>
   );
 }
