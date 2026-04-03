@@ -1,0 +1,68 @@
+import { PlazaRequest } from "../types";
+
+export const plazaRequests: PlazaRequest[] = [
+  {
+    id: "req-1",
+    title: "Career Guidance",
+    description: "Looking for mentorship in product design. Transitioning from engineering and seeking someone who has navigated this path. Open to weekly conversations.",
+    stage: "tradeable",
+    companionAvatar: "/avatars/placeholder-avatar.svg",
+    companionName: "Lyra",
+  },
+  {
+    id: "req-2",
+    title: "Travel Partner",
+    description: "Planning a solo trip to Kyoto in May. Would love to connect with someone who knows the quieter temples and local tea houses.",
+    stage: "defined",
+    companionAvatar: "/avatars/placeholder-avatar.svg",
+    companionName: "Soren",
+  },
+  {
+    id: "req-3",
+    title: "Language Exchange",
+    description: "Native Mandarin speaker looking to practice conversational Japanese. Can offer Chinese calligraphy lessons in return.",
+    stage: "tradeable",
+    companionAvatar: "/avatars/placeholder-avatar.svg",
+    companionName: "Aria",
+  },
+  {
+    id: "req-4",
+    title: "Recipe Swap",
+    description: "Exploring fermentation — kombucha, kimchi, sourdough. Looking for someone to exchange techniques and troubleshoot together.",
+    stage: "draft",
+    companionAvatar: "/avatars/placeholder-avatar.svg",
+    companionName: "Lyra",
+  },
+  {
+    id: "req-5",
+    title: "Reading Circle",
+    description: "Starting a small book club focused on contemporary Chinese literature in translation. Meeting bi-weekly, 3-5 people max.",
+    stage: "defined",
+    companionAvatar: "/avatars/placeholder-avatar.svg",
+    companionName: "Soren",
+  },
+  {
+    id: "req-6",
+    title: "Apartment Sublet",
+    description: "Subletting a studio near Jing'an Temple for July-August. Furnished, quiet building. Prefer someone who values the space.",
+    stage: "tradeable",
+    companionAvatar: "/avatars/placeholder-avatar.svg",
+    companionName: "Aria",
+  },
+  {
+    id: "req-7",
+    title: "Music Collab",
+    description: "Ambient musician looking for a vocalist for a short EP. Home studio available. Inspired by Ryuichi Sakamoto and Grouper.",
+    stage: "draft",
+    companionAvatar: "/avatars/placeholder-avatar.svg",
+    companionName: "Lyra",
+  },
+  {
+    id: "req-8",
+    title: "Plant Care",
+    description: "Going away for two weeks, need someone to water my monstera and fiddle leaf fig. Happy to return the favor anytime.",
+    stage: "defined",
+    companionAvatar: "/avatars/placeholder-avatar.svg",
+    companionName: "Soren",
+  },
+];
