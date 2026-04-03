@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Noto_Serif, Inter } from "next/font/google";
 import "./globals.css";
+import { AppProvider } from "@/lib/context";
 
 const notoSerif = Noto_Serif({
   subsets: ["latin"],
@@ -37,7 +38,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${notoSerif.variable} ${inter.variable}`}>
       <body className="font-sans min-h-dvh">
-        {children}
+        <AppProvider>{children}</AppProvider>
       </body>
     </html>
   );
